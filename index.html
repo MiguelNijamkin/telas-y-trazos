@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Telas y trazos · Deco, bordado e indumentaria hechos a mano</title>
+<meta name="description" content="Telas y trazos: bordados y dibujos de Victoria Haller, y prendas únicas de Su. Hecho a mano en Buenos Aires. Consultá por cada pieza por WhatsApp.">
+<meta name="theme-color" content="#F7F1E6">
+<link rel="icon" href="img/logo.webp">
+<link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson-hyperlegible-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/proceso-canamazo.webp" as="image" fetchpriority="high" media="(max-width:899px)">
+<link rel="preload" href="img/proceso-canamazo-ancha.webp" as="image" fetchpriority="high" media="(min-width:900px)">
+<style>
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url("fonts/bricolage-grotesque-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:200 800;font-display:swap;src:url("fonts/bricolage-grotesque-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+A720-A7FF}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-style:normal;font-weight:200 800;font-display:swap;src:url("fonts/atkinson-hyperlegible-next-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Atkinson Hyperlegible Next";font-style:normal;font-weight:200 800;font-display:swap;src:url("fonts/atkinson-hyperlegible-next-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+A720-A7FF}
+
+:root{
+  --fondo:#F7F1E6;
+  --papel:#FFFCF6;
+  --beige:#EADCC6;
+  --terracota:#B4502F;
+  --terracota-hondo:#963E22;
+  --terracota-apretado:#7E3119;
+  --rosa:#E8A0A0;
+  --rosa-pastel:#F6D6D2;
+  --marron:#3B2418;
+  --marron-suave:#6A4A38;
+  --verde:#2E4A3B;
+  --verde-suave:#DDE5DB;
+  --linea:rgba(59,36,24,.16);
+  --titulo:"Bricolage Grotesque","Atkinson Hyperlegible Next",system-ui,sans-serif;
+  --texto:"Atkinson Hyperlegible Next",system-ui,sans-serif;
+  --trazo:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 18' preserveAspectRatio='none'%3E%3Cpath d='M3 11.5C42 6.8 96 4.6 158 4.9c52 .3 96 2.4 139 5.6-46 1.4-93 2.6-146 3.6C95 15.2 48 15.6 4 15.3c-2.4-.1-3-3.5-1-3.8Z' fill='%23E8A0A0'/%3E%3C/svg%3E");
+  --ancho:1180px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--fondo);color:var(--marron);font-family:var(--texto);font-size:1.1875rem;line-height:1.55;text-rendering:optimizeLegibility}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration-thickness:1.5px;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--verde);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:var(--titulo);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+p{margin:0}
+::selection{background:var(--rosa-pastel)}
+.envoltura{max-width:var(--ancho);margin:0 auto;padding:0 20px}
+@media (min-width:760px){.envoltura{padding:0 40px}}
+.solo-lector{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* El guiño: el trazo rosa del logo, debajo de los títulos */
+.trazo{background:var(--trazo) no-repeat 0 100% / 100% .34em;padding:0 .06em .14em}
+
+/* ——— Cabecera ——— */
+.cabecera{position:sticky;top:0;z-index:20;background:rgba(247,241,230,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
+.cabecera__fila{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marca img{width:40px;height:40px;border-radius:50%}
+.marca span{font-family:var(--titulo);font-weight:800;font-size:1.2rem;letter-spacing:-.02em}
+.menu{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;text-decoration:none;font-family:var(--titulo);font-weight:600;font-size:1rem;border-radius:999px}
+.menu a:hover{background:var(--verde-suave)}
+.menu a.menu__contacto{border:1.5px solid var(--marron);padding:0 16px;margin-left:4px}
+.menu a.menu__contacto:hover{background:var(--marron);color:var(--papel)}
+@media (max-width:759px){.menu .solo-ancho{display:none}}
+
+/* ——— Portada: carrusel de proceso ——— */
+.portada{position:relative;height:min(84svh,820px);min-height:520px;background:var(--beige);overflow:hidden}
+.carrusel{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.carrusel::-webkit-scrollbar{display:none}
+.diapo{position:relative;flex:0 0 100%;height:100%;scroll-snap-align:center;scroll-snap-stop:always;margin:0}
+.diapo picture{display:block;height:100%}
+.diapo img{width:100%;height:100%;object-fit:cover}
+/* En la computadora: una foto grande al centro y las vecinas asomando, más oscuras */
+@media (min-width:900px){
+  .carrusel{gap:12px}
+  .diapo{flex-basis:72%}
+  .diapo img{transition:filter .6s ease}
+  .diapo:not(.activa) img{filter:brightness(.55) saturate(.8)}
+  .carrusel.saltando .diapo img{transition:none}
+}
+.portada::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(30,18,12,0) 38%,rgba(30,18,12,.28) 62%,rgba(30,18,12,.72) 100%)}
+.portada__texto{position:absolute;left:0;right:0;bottom:0;z-index:2;color:var(--papel);padding-bottom:22px;pointer-events:none}
+.portada__texto .envoltura > *{pointer-events:auto}
+.portada__epigrafe{display:inline-block;font-size:.95rem;line-height:1.3;background:rgba(30,18,12,.42);padding:4px 10px;border-radius:999px;margin-bottom:14px;min-height:1.3em}
+.portada h1{font-size:clamp(2.9rem,12vw,6.2rem);font-weight:800;letter-spacing:-.04em;line-height:.92}
+.portada h1 .trazo{background-size:100% .26em;padding-bottom:.1em}
+.portada__sub{font-family:var(--titulo);font-weight:600;font-size:1.15rem;margin-top:10px;max-width:30ch}
+.portada__mundos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px;max-width:520px}
+.portada__mundos a{display:flex;flex-direction:column;justify-content:center;min-height:58px;padding:8px 14px;border-radius:10px;text-decoration:none;font-family:var(--titulo);font-weight:700;font-size:1.08rem;line-height:1.15;background:var(--papel);color:var(--marron)}
+.portada__mundos a small{font-family:var(--texto);font-weight:400;font-size:.9rem;color:var(--marron-suave)}
+.portada__mundos a:hover{background:var(--verde-suave)}
+.portada__controles{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px}
+.puntos{display:flex;gap:6px;flex:1;max-width:260px}
+.puntos button{all:unset;cursor:pointer;flex:1;height:24px;display:flex;align-items:center}
+.puntos button span{display:block;width:100%;height:3px;border-radius:2px;background:rgba(255,252,246,.42);overflow:hidden}
+.puntos button span::after{content:"";display:block;height:100%;width:0;background:var(--papel)}
+.puntos button[aria-current="true"] span::after{width:100%}
+.puntos button:focus-visible{outline:2px solid var(--papel);outline-offset:2px}
+.pausa{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;background:rgba(30,18,12,.42);color:var(--papel);font-family:var(--titulo);font-weight:600;font-size:.98rem}
+.pausa:focus-visible{outline:2px solid var(--papel);outline-offset:2px}
+.pausa svg{width:16px;height:16px}
+.flecha{all:unset;cursor:pointer;position:absolute;top:50%;z-index:3;width:52px;height:52px;margin-top:-26px;border-radius:50%;display:none;place-content:center;background:rgba(255,252,246,.88);color:var(--marron);box-shadow:0 6px 18px -8px rgba(30,18,12,.5)}
+.flecha svg{width:22px;height:22px}
+.flecha:hover{background:var(--papel)}
+.flecha:focus-visible{outline:3px solid var(--papel);outline-offset:2px}
+.flecha--ant{left:20px}.flecha--sig{right:20px}
+@media (hover:hover) and (pointer:fine){.flecha{display:grid}}
+@media (min-width:760px){
+  .portada{height:min(86vh,860px)}
+  .portada__texto{padding-bottom:34px}
+  .portada__sub{font-size:1.3rem}
+}
+
+/* ——— Presentación ——— */
+.presentacion{padding:64px 0 8px}
+.presentacion p{font-family:var(--titulo);font-weight:600;font-size:clamp(1.45rem,4.6vw,2.3rem);line-height:1.2;letter-spacing:-.015em;max-width:30ch}
+.presentacion p em{font-style:normal;color:var(--verde)}
+
+/* ——— Catálogo ——— */
+.catalogo{padding-top:64px}
+.catalogo__cabeza{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 24px;padding-bottom:18px;border-bottom:1px solid var(--linea)}
+.catalogo__cabeza h2{font-size:clamp(2.3rem,8vw,3.9rem);font-weight:800;letter-spacing:-.035em}
+.catalogo__nota{font-size:1rem;color:var(--marron-suave);margin:14px 0 22px !important}
+.filtros{display:flex;flex-wrap:wrap;gap:8px}
+.filtros button{all:unset;cursor:pointer;min-height:44px;padding:0 16px;display:inline-flex;align-items:center;border-radius:999px;border:1.5px solid var(--linea);font-family:var(--titulo);font-weight:600;font-size:1rem}
+.filtros button:hover{border-color:var(--verde)}
+.filtros button[aria-pressed="true"]{background:var(--verde);border-color:var(--verde);color:var(--papel)}
+.filtros button:focus-visible{outline:3px solid var(--verde);outline-offset:2px}
+.grilla{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:row dense;gap:26px 12px;list-style:none;margin:0;padding:0}
+@media (min-width:760px){.grilla{grid-template-columns:repeat(3,1fr);gap:36px 22px}}
+@media (min-width:1100px){.grilla{grid-template-columns:repeat(4,1fr)}}
+.grilla > li{display:flex}
+.grilla > li[hidden]{display:none}
+.grilla > li.ancha{grid-column:span 2}
+.pieza{all:unset;cursor:pointer;display:flex;flex-direction:column;width:100%;-webkit-tap-highlight-color:transparent}
+.pieza__foto{position:relative;overflow:hidden;border-radius:4px;background:var(--beige)}
+.pieza__foto img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.grilla > li.ancha .pieza__foto img{aspect-ratio:8/5}
+@media (hover:hover){.pieza:hover .pieza__foto img{transform:scale(1.03)}}
+@media (prefers-reduced-motion:reduce){.pieza__foto img{transition:none}}
+.pieza:focus-visible .pieza__foto{outline:3px solid var(--verde);outline-offset:3px}
+.pieza__datos{display:flex;flex-direction:column;gap:2px;margin-top:10px}
+.pieza__nombre{font-size:1rem;line-height:1.3;font-weight:600}
+.pieza__por{font-family:var(--titulo);font-size:.95rem;font-weight:600;color:var(--verde)}
+
+/* ——— Quiénes las hacen ——— */
+.quienes{display:grid;gap:56px;margin-top:88px;padding-top:40px;border-top:1px solid var(--linea)}
+.quien h2{font-size:clamp(2rem,6.4vw,2.9rem);font-weight:800;letter-spacing:-.03em}
+.quien__por{font-family:var(--titulo);font-weight:600;font-size:1.1rem;color:var(--verde);margin-top:6px !important}
+.quien .cita{font-family:var(--titulo);font-weight:700;font-size:clamp(1.35rem,3.8vw,1.75rem);line-height:1.2;letter-spacing:-.015em;margin:22px 0 12px !important}
+.quien > p:not([class]){max-width:52ch}
+.datos-cortos{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px;padding:0;list-style:none}
+.datos-cortos li{font-family:var(--titulo);font-weight:600;font-size:.98rem;background:var(--verde-suave);color:var(--verde);padding:6px 12px;border-radius:999px}
+@media (min-width:860px){.quienes{grid-template-columns:1fr 1fr;gap:56px}}
+
+/* Botón de WhatsApp */
+.consultar{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;gap:12px;min-height:60px;padding:12px 24px;border-radius:999px;border:0;background:var(--terracota-hondo);color:var(--papel);text-decoration:none;font-family:var(--titulo);font-weight:700;font-size:1.15rem;line-height:1.15;text-align:left;cursor:pointer}
+.consultar::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--terracota-apretado);clip-path:inset(0 100% 0 0);transition:clip-path .35s cubic-bezier(.3,.7,.2,1)}
+.consultar:hover::before,.consultar:active::before,.consultar:focus-visible::before{clip-path:inset(0)}
+@media (prefers-reduced-motion:reduce){.consultar::before{transition:none}}
+.consultar svg{width:26px;height:26px;flex:none}
+.consultar small{display:block;font-family:var(--texto);font-weight:400;font-size:.92rem;opacity:.92}
+.cierre{display:grid;gap:14px;margin-top:48px;padding:26px 0 0;border-top:1px solid var(--linea)}
+.cierre p{max-width:52ch;font-size:1.02rem}
+@media (min-width:760px){.cierre{grid-template-columns:auto 1fr;align-items:center;gap:28px}}
+
+/* ——— Cómo pedir ——— */
+.como{margin-top:96px;background:var(--verde);color:var(--papel);padding:64px 0 72px}
+.como h2{font-size:clamp(2.3rem,8vw,3.6rem);font-weight:800;letter-spacing:-.035em}
+.como h2 .trazo{color:var(--papel)}
+.como__intro{margin-top:12px;max-width:52ch;opacity:.92}
+.pasos{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:22px;counter-reset:paso}
+.pasos li{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;counter-increment:paso}
+.pasos li::before{content:counter(paso);width:42px;height:42px;border-radius:50%;display:grid;place-content:center;background:var(--papel);color:var(--verde);font-family:var(--titulo);font-weight:800;font-size:1.25rem}
+.pasos strong{display:block;font-family:var(--titulo);font-size:1.2rem;line-height:1.2;margin-top:2px}
+.datos{margin:44px 0 0;border-top:1px solid rgba(255,252,246,.25)}
+.datos > div{display:grid;gap:4px;padding:16px 0;border-bottom:1px solid rgba(255,252,246,.25)}
+.datos dt{font-family:var(--titulo);font-weight:700;font-size:1.08rem}
+.datos dd{margin:0;opacity:.94}
+.preguntas{margin-top:48px}
+.preguntas h3{font-size:1.6rem;font-weight:800;margin-bottom:8px}
+details{border-bottom:1px solid rgba(255,252,246,.25)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:58px;padding:12px 0;font-family:var(--titulo);font-weight:700;font-size:1.12rem;line-height:1.25}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:12px;height:12px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg) translate(-3px,-3px);transition:transform .25s ease}
+details[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
+details > div{padding:0 0 18px;max-width:62ch;opacity:.94}
+.como :focus-visible{outline-color:var(--papel)}
+.pendiente{display:inline-block;font-family:var(--titulo);font-weight:700;font-size:.85rem;background:var(--rosa-pastel);color:var(--marron);border:1.5px dashed var(--terracota-hondo);border-radius:4px;padding:1px 8px}
+@media (min-width:760px){
+  .pasos{grid-template-columns:repeat(3,1fr);gap:32px}
+  .datos > div{grid-template-columns:220px 1fr;gap:24px}
+}
+
+/* ——— Pie ——— */
+.pie{padding:56px 0 calc(48px + env(safe-area-inset-bottom))}
+.pie__marca{display:flex;align-items:center;gap:14px}
+.pie__marca img{width:72px;height:72px;border-radius:50%}
+.pie__marca strong{display:block;font-family:var(--titulo);font-size:1.45rem}
+.pie__marca span{font-size:1rem;color:var(--marron-suave)}
+.pie__frase{font-family:var(--titulo);font-weight:700;font-size:1.4rem;line-height:1.2;margin-top:28px;max-width:30ch}
+.pie__quien{font-size:1rem;color:var(--marron-suave);margin-top:6px}
+.enlaces{display:grid;gap:10px;margin-top:26px}
+.enlace{display:flex;align-items:center;gap:12px;min-height:58px;padding:10px 18px;border-radius:12px;background:var(--papel);text-decoration:none;font-family:var(--titulo);font-weight:700;font-size:1.06rem;line-height:1.2;border:1px solid var(--linea)}
+.enlace:hover{border-color:var(--verde)}
+.enlace svg{width:24px;height:24px;flex:none;color:var(--verde)}
+.enlace small{display:block;font-family:var(--texto);font-weight:400;font-size:.92rem;color:var(--marron-suave)}
+.pie__nota{margin-top:28px;font-size:.92rem;color:var(--marron-suave)}
+@media (min-width:760px){.enlaces{grid-template-columns:repeat(3,1fr)}}
+
+/* ——— Ampliación ——— */
+.ampliacion{border:0;padding:0;margin:0;width:100%;max-width:100%;height:100%;max-height:100%;background:var(--fondo);color:var(--marron)}
+.ampliacion::backdrop{background:rgba(30,18,12,.6)}
+.ampliacion[open]{display:flex;flex-direction:column}
+.ampliacion__barra{display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:12px 16px 0}
+.ampliacion .numero{display:none}
+.boton-texto{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;border-radius:999px;font-family:var(--titulo);font-weight:700;font-size:1.02rem;background:var(--papel);border:1px solid var(--linea)}
+.boton-texto:focus-visible{outline:3px solid var(--verde);outline-offset:2px}
+.boton-texto svg{width:20px;height:20px}
+.ampliacion__cuerpo{flex:1;min-height:0;display:flex;flex-direction:column;gap:14px;padding:12px 16px calc(16px + env(safe-area-inset-bottom));max-width:760px;width:100%;margin:0 auto;transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .3s ease}
+.ampliacion__cuerpo.arrastrando{transition:none}
+.ampliacion__muestra{flex:1;min-height:0;display:flex;flex-direction:column}
+.ampliacion__muestra .muestra__marco{flex:1;min-height:0;display:flex;flex-direction:column}
+.ampliacion__visor{position:relative;flex:1;min-height:0;overflow:hidden;touch-action:none;background:var(--beige);border-radius:4px;cursor:zoom-in}
+.ampliacion__visor.acercada{cursor:grab}
+.ampliacion__foto{width:100%;height:100%;object-fit:contain;transform-origin:50% 50%;transition:transform .3s cubic-bezier(.2,.8,.2,1);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.ampliacion__visor.arrastrando .ampliacion__foto{transition:none}
+.ampliacion__acercar{position:absolute;right:10px;bottom:10px;z-index:1}
+@media (prefers-reduced-motion:reduce){.ampliacion__foto,.ampliacion__cuerpo{transition:none}}
+.ampliacion__datos{display:flex;flex-direction:column;gap:2px;margin-top:12px}
+.ampliacion__nombre{font-family:var(--titulo);font-weight:800;font-size:1.35rem;line-height:1.15}
+.ampliacion__quien{font-size:1rem;color:var(--marron-suave)}
+.ampliacion .consultar{justify-content:center}
+.ampliacion__nav{display:flex;justify-content:space-between;gap:10px}
+::view-transition-old(muestra-activa),::view-transition-new(muestra-activa){height:100%;object-fit:contain;animation-duration:.42s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+#panel-medicion{position:fixed;inset:auto 12px 12px auto;margin:0;z-index:50;max-width:min(340px,calc(100% - 24px));max-height:45vh;overflow:auto;background:var(--papel);color:var(--marron);border:2px solid var(--marron);border-radius:8px;padding:10px 12px;font-size:.95rem}
+body.con-ampliacion #panel-medicion{inset:72px 12px auto auto;max-height:28vh}
+#panel-medicion button{margin-left:10px;font:inherit;font-weight:700;min-height:36px;padding:0 10px;border:2px solid var(--marron);border-radius:4px;background:transparent;color:inherit;cursor:pointer}
+#panel-medicion table{width:100%;margin-top:8px;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#panel-medicion td{padding:3px 0;border-top:1px solid var(--linea)}
+#panel-medicion td+td{text-align:right}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-wsp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.48-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35M12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.89-9.89 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.17-1.24-6.16-3.48-8.4"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.4"/></g><circle cx="17.6" cy="6.4" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-lupa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></g></symbol>
+    <symbol id="i-lupa-menos" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M7.5 10.5h6"/></g></symbol>
+    <symbol id="i-cerrar" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-ant" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sig" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pausa" viewBox="0 0 16 16"><path d="M4 2.5v11M12 2.5v11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 16 16"><path d="M4.5 2.6v10.8L13 8Z" fill="currentColor" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="cabecera">
+  <div class="envoltura cabecera__fila">
+    <a class="marca" href="#inicio"><img src="img/logo.webp" width="449" height="449" alt=""><span>Telas y trazos</span></a>
+    <nav aria-label="Secciones">
+      <ul class="menu">
+        <li class="solo-ancho"><a href="#piezas" data-filtro="victoria">Deco &amp; Bordado</a></li>
+        <li class="solo-ancho"><a href="#piezas" data-filtro="susana">Indumentaria</a></li>
+        <li class="solo-ancho"><a href="#como-pedir">Cómo pedir</a></li>
+        <li><a class="menu__contacto" href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="portada" aria-roledescription="carrusel" aria-label="Así se hace Telas y trazos">
+    <div class="carrusel" id="carrusel" tabindex="0">
+      <figure class="diapo" aria-roledescription="foto" aria-label="1 de 7"><picture><source media="(min-width:900px)" srcset="img/proceso-canamazo-ancha.webp"><img src="img/proceso-canamazo.webp" width="1080" height="1920" alt="Cañamazo a medio bordar con lana violeta, y ovillos de lana alrededor" style="object-position:50% 60%" fetchpriority="high" data-epigrafe="Victoria borda en cañamazo, con lana"></picture></figure>
+      <figure class="diapo" aria-roledescription="foto" aria-label="2 de 7"><picture><source media="(min-width:900px)" srcset="img/proceso-su-calado-ancha.webp"><img src="img/proceso-su-calado.webp" width="1080" height="1350" alt="De cerca, el calado de un sweater crema de Su" loading="lazy" data-epigrafe="El calado de un sweater de Su"></picture></figure>
+      <figure class="diapo" aria-roledescription="foto" aria-label="3 de 7"><picture><source media="(min-width:900px)" srcset="img/proceso-dibujo-ancha.webp"><img src="img/proceso-dibujo.webp" width="1080" height="1920" alt="Las manos de Victoria dibujando con marcador negro en su cuaderno" style="object-position:50% 40%" loading="lazy" data-epigrafe="Victoria dibuja en su mesa"></picture></figure>
+      <figure class="diapo" aria-roledescription="foto" aria-label="4 de 7"><picture><source media="(min-width:900px)" srcset="img/proceso-bargello-ancha.webp"><img src="img/proceso-bargello.webp" width="1080" height="1920" alt="Bordado bargello violeta, amarillo y verde sobre una funda cruda" style="object-position:50% 45%" loading="lazy" data-epigrafe="Punto bargello, de cerca"></picture></figure>
+      <figure class="diapo" aria-roledescription="foto" aria-label="5 de 7"><picture><source media="(min-width:900px)" srcset="img/proceso-su-trama-ancha.webp"><img src="img/proceso-su-trama.webp" width="1080" height="1350" alt="La trama con trenzas de un conjunto marrón de Su" loading="lazy" data-epigrafe="Telas con trama, el mundo de Su"></picture></figure>
+      <figure class="diapo" aria-roledescription="foto" aria-label="6 de 7"><picture><source media="(min-width:900px)" srcset="img/proceso-manos-ancha.webp"><img src="img/proceso-manos.webp" width="788" height="1400" alt="Las manos de Victoria pasando hilos de colores por una tarjeta" style="object-position:50% 50%" loading="lazy" data-epigrafe="Tarjetas con hilo, a mano"></picture></figure>
+      <figure class="diapo" aria-roledescription="foto" aria-label="7 de 7"><picture><source media="(min-width:900px)" srcset="img/proceso-dibujos-ancha.webp"><img src="img/proceso-dibujos.webp" width="1080" height="1920" alt="Muchos dibujos de Victoria desparramados: peces, un gato, casitas y flores" style="object-position:50% 40%" loading="lazy" data-epigrafe="Dibujos de Victoria"></picture></figure>
+    </div>
+    <button class="flecha flecha--ant" type="button" id="car-ant" aria-label="Foto anterior"><svg aria-hidden="true"><use href="#i-ant"/></svg></button>
+    <button class="flecha flecha--sig" type="button" id="car-sig" aria-label="Foto siguiente"><svg aria-hidden="true"><use href="#i-sig"/></svg></button>
+    <div class="portada__texto">
+      <div class="envoltura">
+        <p class="portada__epigrafe" id="car-epigrafe" aria-live="polite">Victoria borda en cañamazo, con lana</p>
+        <h1><span class="trazo">Telas y trazos</span></h1>
+        <p class="portada__sub">Hecho a mano en Buenos Aires. Piezas únicas, se consultan por WhatsApp.</p>
+        <div class="portada__mundos">
+          <a href="#piezas" data-filtro="victoria" data-cuenta="portada-deco">Deco &amp; Bordado<small>por Victoria</small></a>
+          <a href="#piezas" data-filtro="susana" data-cuenta="portada-indumentaria">Indumentaria<small>por Su</small></a>
+        </div>
+        <div class="portada__controles">
+          <div class="puntos" id="car-puntos" role="group" aria-label="Elegir foto"></div>
+          <button class="pausa" type="button" id="car-pausa"><svg aria-hidden="true"><use href="#i-pausa"/></svg><span>Pausar</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="envoltura">
+    <section class="presentacion" aria-label="Qué es Telas y trazos">
+      <p>Dos mundos hechos a mano bajo una misma marca: <em>bordados y dibujos</em> para la casa, y <em>prendas únicas</em> para vestir.</p>
+    </section>
+
+    <!-- Catálogo: todas las piezas mezcladas, cada una dice quién la hizo -->
+    <section class="catalogo" id="piezas" aria-labelledby="t-piezas">
+      <div class="catalogo__cabeza">
+        <h2 id="t-piezas"><span class="trazo">Piezas</span></h2>
+        <div class="filtros" role="group" aria-label="Mostrar">
+          <button type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+          <button type="button" data-filtro="victoria" aria-pressed="false">Deco &amp; Bordado</button>
+          <button type="button" data-filtro="susana" aria-pressed="false">Indumentaria</button>
+        </div>
+      </div>
+      <p class="catalogo__nota">Tocá una pieza para verla de cerca y consultar por ella.</p>
+      <ul class="grilla" id="grilla"></ul>
+    </section>
+
+    <!-- Quiénes las hacen: breve, sin fotos de ellas -->
+    <section class="quienes" aria-label="Quiénes las hacen">
+      <article class="quien" id="deco" aria-labelledby="t-deco">
+        <h2 id="t-deco"><span class="trazo">Deco &amp; Bordado</span></h2>
+        <p class="quien__por">por Victoria Haller</p>
+        <p class="cita">«Es mi meditación, mi cable a tierra.»</p>
+        <p>Victoria tiene 81 años, es arquitecta y abuela de diez nietos. Aprendió a tejer de chica con su mamá y hace un año empezó a dibujar y a bordar en cañamazo con lana. Le gusta, sobre todo, combinar colores.</p>
+        <ul class="datos-cortos"><li>Fundas, cuadros, tarjetas y tejidos</li><li>Hace a pedido</li></ul>
+        <a class="consultar" href="#" data-wsp="victoria" data-cuenta="wsp-victoria"><svg aria-hidden="true"><use href="#i-wsp"/></svg><span>Escribile a Victoria<small>Para encargar algo a pedido</small></span></a>
+      </article>
+      <article class="quien" id="indumentaria" aria-labelledby="t-ind">
+        <h2 id="t-ind"><span class="trazo">Indumentaria</span></h2>
+        <p class="quien__por">por Su</p>
+        <p class="cita">«Lo mío es el gusto por las telas, los colores y la textura.»</p>
+        <p>Su hace ropa estética y cómoda, que se combina de distintas maneras. Su abuela cosía y su mamá bordaba y tejía. Trabaja a cualquier hora, cuando le surgen las ideas más locas, siempre con mate.</p>
+        <ul class="datos-cortos"><li>Prendas únicas</li><li>Dos tamaños: S y M/L</li></ul>
+        <a class="consultar" href="#" data-wsp="susana" data-cuenta="wsp-susana"><svg aria-hidden="true"><use href="#i-wsp"/></svg><span>Escribile a Su<small>Para consultar por una prenda</small></span></a>
+      </article>
+    </section>
+  </div>
+
+  <!-- Cómo pedir -->
+  <section class="como" id="como-pedir" aria-labelledby="t-como">
+    <div class="envoltura">
+      <h2 id="t-como">Cómo pedir</h2>
+      <p class="como__intro">No es una tienda: cada pieza es única y se charla por WhatsApp con quien la hizo.</p>
+      <ol class="pasos">
+        <li><div><strong>Elegí una pieza</strong>Tocala para verla grande.</div></li>
+        <li><div><strong>Consultá por ella</strong>El botón abre WhatsApp con el mensaje ya escrito, para quien la hizo.</div></li>
+        <li><div><strong>Coordinan la entrega</strong>Te cuentan si está disponible, el precio y cómo llega.</div></li>
+      </ol>
+      <dl class="datos">
+        <div><dt>Entregas</dt><dd>Envíos dentro de Capital y a todo el país. En Capital también se puede retirar.</dd></div>
+        <div><dt>Pagos</dt><dd>Transferencia o efectivo.</dd></div>
+        <div><dt>A pedido</dt><dd>Victoria hace a pedido sus piezas: una semana, o 15 días las más laboriosas. Las prendas de Su son únicas y no se repiten.</dd></div>
+        <div><dt>Dónde estamos</dt><dd>Taller en Buenos Aires (Capital). Las ferias se avisan en Instagram.</dd></div>
+      </dl>
+      <div class="preguntas">
+        <h3>Preguntas frecuentes</h3>
+        <details><summary>¿Las fundas incluyen el relleno?</summary><div><p>No. Se vende solo la funda bordada.</p></div></details>
+        <details><summary>¿Cómo se lavan las piezas bordadas?</summary><div><p><span class="pendiente">Pendiente: lo cuenta Victoria</span></p></div></details>
+        <details><summary>¿Qué talle son las prendas?</summary><div><p>Vienen en dos tamaños: uno más holgado, para M y L, y otro para S. Consultale a Su por la prenda que te guste.</p></div></details>
+        <details><summary>¿Cómo se lavan las prendas?</summary><div><p>Con jabón de ropa.</p></div></details>
+        <details><summary>¿Puedo comprar solo una parte del conjunto?</summary><div><p>Sí, los conjuntos se pueden comprar por separado: por ejemplo, la remera y no el pantalón.</p></div></details>
+        <details><summary>¿Por qué no hay precios?</summary><div><p>Porque cada pieza es única. Consultá por la que te guste y te pasan el precio por WhatsApp.</p></div></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie" id="contacto">
+  <div class="envoltura">
+    <div class="pie__marca"><img src="img/logo.webp" width="449" height="449" alt="Logo de Telas y trazos"><div><strong>Telas y trazos</strong><span>Victoria Haller y Su</span></div></div>
+    <p class="pie__frase">«Algo agradable a los ojos, produce deleite.»</p>
+    <p class="pie__quien">Victoria, sobre Telas y trazos</p>
+    <div class="enlaces">
+      <a class="enlace" href="#" data-wsp="victoria" data-cuenta="wsp-victoria-pie"><svg aria-hidden="true"><use href="#i-wsp"/></svg><span>Victoria · Deco &amp; Bordado<small>WhatsApp 11 5690-7109</small></span></a>
+      <a class="enlace" href="#" data-wsp="susana" data-cuenta="wsp-susana-pie"><svg aria-hidden="true"><use href="#i-wsp"/></svg><span>Su · Indumentaria<small>WhatsApp 11 6035-6814</small></span></a>
+      <a class="enlace" href="https://www.instagram.com/telas.y.trazos" rel="noopener" data-cuenta="instagram"><svg aria-hidden="true"><use href="#i-ig"/></svg><span>@telas.y.trazos<small>Novedades y ferias</small></span></a>
+    </div>
+    <p class="pie__nota">Demo interna: los nombres de las piezas son provisorios.</p>
+  </div>
+</footer>
+
+<dialog class="ampliacion" id="ampliacion" aria-labelledby="amp-nombre">
+  <div class="ampliacion__barra">
+    <span class="numero" id="amp-numero"></span>
+    <button class="boton-texto" type="button" id="amp-cerrar"><svg aria-hidden="true"><use href="#i-cerrar"/></svg>Cerrar</button>
+  </div>
+  <div class="ampliacion__cuerpo">
+    <div class="ampliacion__muestra muestra">
+      <div class="muestra__marco">
+        <div class="ampliacion__visor" id="amp-visor">
+          <img class="ampliacion__foto" id="amp-foto" src="img/IMG_9085.webp" alt="Funda bargello en zigzag ocre" loading="lazy" draggable="false">
+          <button class="boton-texto ampliacion__acercar" type="button" id="amp-acercar" aria-pressed="false"><svg aria-hidden="true"><use href="#i-lupa"/></svg><span>Ver de cerca</span></button>
+        </div>
+        <p class="solo-lector" id="amp-aviso" aria-live="polite"></p>
+        <div class="ampliacion__datos">
+          <span class="ampliacion__nombre" id="amp-nombre"></span>
+          <span class="ampliacion__quien" id="amp-quien"></span>
+        </div>
+      </div>
+    </div>
+    <a class="consultar" id="amp-consultar" href="#" target="_blank" rel="noopener">
+      <svg aria-hidden="true"><use href="#i-wsp"/></svg>
+      <span>Consultar por esta pieza<small id="amp-a-quien"></small></span>
+    </a>
+    <div class="ampliacion__nav">
+      <button class="boton-texto" type="button" id="amp-ant"><svg aria-hidden="true"><use href="#i-ant"/></svg>Anterior</button>
+      <button class="boton-texto" type="button" id="amp-sig">Siguiente<svg aria-hidden="true"><use href="#i-sig"/></svg></button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+document.documentElement.classList.add('js');
+
+const PERSONAS = {
+  victoria: { nombre: 'Victoria', tel: '5491156907109' },
+  susana:   { nombre: 'Su',   tel: '5491160356814' }
+};
+
+// Cada pieza: número, foto, nombre, quién la hizo, fila, color de la hebra
+const PIEZAS = [
+  ['D-01','IMG_9085','Funda bargello en zigzag ocre','victoria','fundas','#C77B2E','50% 40%','','c'],
+  ['D-02','IMG_9088','Funda con diagonales de colores','victoria','fundas','#2E8F7A','50% 40%','','c'],
+  ['D-03','IMG_9083','Funda con rombos violeta y tierra','victoria','fundas','#7A3E6B','50% 40%','','c'],
+  ['D-04','IMG_9084','Funda de rayas verticales','victoria','fundas','#B5473A','50% 40%','','c'],
+  ['D-05','IMG_9087','Funda en bloques tierra','victoria','fundas','#7A4A2B','50% 50%','','c'],
+  ['D-06','IMG_9089','Funda de rayas bordó','victoria','fundas','#7A1F2B','50% 40%','','c'],
+  ['D-07','IMG_8717','Cuadro bargello de escamas','victoria','cuadros','#D2A73B','50% 40%'],
+  ['D-08','IMG_8724','Cuatro cuadritos de colores','victoria','cuadros','#4E8A3A','50% 55%'],
+  ['D-09','tarjeta-cuadritos','Tarjeta de cuadritos con hilo','victoria','tarjetas','#3C8D5A','50% 50%','ancha'],
+  ['D-10','tarjeta-flores','Tarjeta de flores con hilo','victoria','tarjetas','#D86A3A','50% 50%','ancha'],
+  ['D-11','tarjeta-rama','Tarjeta de rama con frutos','victoria','tarjetas','#6A8A3A','50% 50%','ancha'],
+  ['D-12','IMG_9082','Tarjeta con hilo en abanico','victoria','tarjetas','#E0742F','50% 45%'],
+  ['D-13','IMG_9080','Tarjeta de cumpleaños bordada','victoria','tarjetas','#2F6FB5','50% 40%'],
+  ['D-14','IMG_8680','Llaveros tejidos','victoria','abrigo','#D04A3A','50% 45%'],
+  ['D-15','IMG_8677','Llaveros con su tarjeta','victoria','abrigo','#8A3E8F','50% 35%'],
+  ['D-16','IMG_8690','Mitones turquesa','victoria','abrigo','#2FA6B2','50% 40%'],
+  ['D-17','IMG_8698','Mitones bordó y verde','victoria','abrigo','#7A1F2B','50% 40%'],
+  ['D-18','IMG_8692','Mitones negro y mostaza','victoria','abrigo','#C9922F','50% 40%'],
+  ['D-19','IMG_8701','Mitones verde inglés','victoria','abrigo','#2E5A3A','50% 40%'],
+  ['I-01','IMG_8805','Conjunto crudo, top y pantalón','susana','conjuntos','#B89F78','50% 35%'],
+  ['I-02','IMG_8826','Conjunto marrón con falda larga','susana','conjuntos','#8A5A3A','50% 40%'],
+  ['I-03','IMG_8819','Conjunto marrón de remera y pantalón','susana','conjuntos','#5A3A2A','50% 35%'],
+  ['I-04','IMG_8813','Conjunto negro, top y short','susana','conjuntos','#2A2220','50% 35%'],
+  ['I-05','IMG_8840','Blusa celeste','susana','prendas','#7FA3C9','50% 25%'],
+  ['I-06','IMG_8845','Chaleco gris con cuello','susana','prendas','#8C918A','50% 25%'],
+  ['I-07','IMG_8849','Chaleco beige con cuello','susana','prendas','#B79B78','50% 25%'],
+  ['I-08','IMG_8850','Sweater calado crema','susana','prendas','#CDBF8E','50% 25%'],
+  ['I-09','IMG_8857','Sweater calado negro','susana','prendas','#2A2420','50% 25%'],
+  ['I-10','IMG_8862','Vestido celeste','susana','prendas','#8FB0D3','50% 30%']
+].map(([numero,foto,nombre,quien,fila,hebra,pos,ancha,recorte]) => ({numero,foto,nombre,quien,fila,hebra,pos,ancha:!!ancha,mini: foto + (recorte ? '-c' : '-s'),apaisada:!!recorte}));
+
+// Medición: si está cargado el contador (GoatCounter), cuenta el evento; si no, no hace nada.
+// En la demo, además, se guarda en este navegador y se ve abriendo la página con ?medir
+const PARAMS = new URLSearchParams(location.search);
+const ORIGEN = (PARAMS.get('ref') || (document.referrer ? 'otro-sitio' : 'directo')).replace(/[^a-z0-9-]/gi, '').slice(0, 20) || 'directo';
+const CLAVE = 'tyt-medicion';
+function leerRegistro(){ try { return JSON.parse(localStorage.getItem(CLAVE) || '{}'); } catch(e) { return {}; } }
+function cuenta(nombre){
+  try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: nombre, event: true }); } catch(e) {}
+  const d = leerRegistro();
+  d[nombre] = (d[nombre] || 0) + 1;
+  try { localStorage.setItem(CLAVE, JSON.stringify(d)); } catch(e) {}
+  pintarPanel();
+}
+function pintarPanel(){
+  const panel = document.getElementById('panel-medicion');
+  if (!panel) return;
+  const d = leerRegistro();
+  const filas = Object.entries(d).sort((a, b) => b[1] - a[1]);
+  panel.querySelector('tbody').innerHTML = filas.length
+    ? filas.map(([k, v]) => '<tr><td>' + k + '</td><td>' + v + '</td></tr>').join('')
+    : '<tr><td colspan="2">Todavía no hay eventos.</td></tr>';
+}
+if (PARAMS.has('medir')) {
+  const panel = document.createElement('aside');
+  panel.id = 'panel-medicion';
+  panel.setAttribute('aria-label', 'Medición de la demo');
+  panel.innerHTML = '<strong>Medición (solo en este navegador)</strong><button type="button">Borrar</button><table><tbody></tbody></table>';
+  panel.querySelector('button').addEventListener('click', () => { try { localStorage.removeItem(CLAVE); } catch(e) {} pintarPanel(); });
+  panel.setAttribute('popover', 'manual');
+  document.body.appendChild(panel);
+  if (panel.showPopover) panel.showPopover();
+}
+function panelArriba(){ document.body.classList.add('con-ampliacion'); const pm = document.getElementById('panel-medicion'); if (pm && pm.showPopover) { try { pm.hidePopover(); pm.showPopover(); } catch(e) {} } }
+cuenta('visita-desde-' + ORIGEN);
+function enlaceWsp(persona, texto){
+  return 'https://wa.me/' + PERSONAS[persona].tel + '?text=' + encodeURIComponent(texto);
+}
+function textoPieza(p){
+  return 'Hola ' + PERSONAS[p.quien].nombre + ', quiero consultar por la pieza ' + p.numero + ' (' + p.nombre.toLowerCase() + ') que vi en la web de Telas y trazos.';
+}
+
+// Catálogo: las piezas de las dos, mezcladas de forma pareja (ninguna va primero); cada una dice quién la hizo
+const POR = { victoria: 'por Victoria', susana: 'por Su' };
+const ORDEN = (() => {
+  const grupos = {};
+  PIEZAS.forEach((p, i) => { (grupos[p.quien] = grupos[p.quien] || []).push(i); });
+  const claves = [];
+  Object.values(grupos).forEach(g => g.forEach((i, k) => claves.push([(k + 0.5) / g.length, i])));
+  return claves.sort((a, b) => a[0] - b[0]).map(c => c[1]);
+})();
+const grilla = document.getElementById('grilla');
+ORDEN.forEach(i => {
+  const p = PIEZAS[i];
+  const li = document.createElement('li');
+  li.dataset.quien = p.quien;
+  if (p.ancha) li.className = 'ancha';
+  li.innerHTML = `<button class="pieza" type="button" data-i="${i}" aria-label="Ver y consultar: ${p.nombre}, ${POR[p.quien]}">
+      <span class="pieza__foto"><img class="muestra__foto" src="img/${p.foto}-m.webp" alt="" loading="lazy" decoding="async" style="object-position:${p.pos}"></span>
+      <span class="pieza__datos"><span class="pieza__nombre">${p.nombre}</span><span class="pieza__por">${POR[p.quien]}</span></span>
+    </button>`;
+  grilla.appendChild(li);
+});
+// Filtros: «Todas», o solo las de una. Los botones de la portada y del menú también filtran.
+function filtrar(f){
+  grilla.querySelectorAll('li').forEach(li => { li.hidden = f !== 'todas' && li.dataset.quien !== f; });
+  document.querySelectorAll('.filtros button').forEach(b => b.setAttribute('aria-pressed', b.dataset.filtro === f ? 'true' : 'false'));
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-filtro]');
+  if (!b) return;
+  filtrar(b.dataset.filtro);
+  cuenta('filtro-' + b.dataset.filtro);
+});
+
+// Botones de WhatsApp generales
+document.querySelectorAll('[data-wsp]').forEach(a => {
+  const quien = a.dataset.wsp;
+  a.href = enlaceWsp(quien, 'Hola ' + PERSONAS[quien].nombre + ', te escribo desde la web de Telas y trazos.');
+  a.target = '_blank'; a.rel = 'noopener';
+});
+document.addEventListener('click', e => {
+  const c = e.target.closest('[data-cuenta]');
+  if (c) cuenta(c.dataset.cuenta);
+});
+
+// Ampliación
+const dlg = document.getElementById('ampliacion');
+const ampFoto = document.getElementById('amp-foto');
+let actual = -1, origen = null;
+
+function pintar(i){
+  const p = PIEZAS[i];
+  actual = i;
+  ampFoto.src = 'img/' + p.foto + '.webp';
+  ampFoto.alt = p.nombre;
+  document.getElementById('amp-numero').textContent = 'N.º ' + p.numero;
+  document.getElementById('amp-nombre').textContent = p.nombre;
+  document.getElementById('amp-quien').textContent = (p.quien === 'victoria' ? 'Deco & Bordado · por Victoria' : 'Indumentaria · por Su');
+  document.getElementById('amp-a-quien').textContent = 'Le escribís a ' + PERSONAS[p.quien].nombre + ' por WhatsApp';
+  const btn = document.getElementById('amp-consultar');
+  btn.href = enlaceWsp(p.quien, textoPieza(p));
+  btn.dataset.cuenta = 'consulta-' + p.numero + '-' + (p.quien === 'victoria' ? 'deco' : 'indumentaria');
+  dlg.querySelector('.ampliacion__muestra').style.setProperty('--hebra', p.hebra);
+  origen = document.querySelector('.pieza[data-i="' + i + '"]') || origen;
+  ponerZoom(1);
+  history.replaceState(null, '', '#pieza-' + p.numero);
+  cuenta('ampliar-' + p.numero);
+}
+
+const SIN_MOVIMIENTO = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+function abrir(i, desde){
+  origen = desde;
+  if (desde) desde.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+  const hacer = () => { pintar(i); if (!dlg.open) dlg.showModal(); panelArriba(); };
+  const img = desde && desde.querySelector('.muestra__foto');
+  if (document.startViewTransition && img && !SIN_MOVIMIENTO()) {
+    img.style.viewTransitionName = 'muestra-activa';
+    const t = document.startViewTransition(() => { img.style.viewTransitionName = ''; ampFoto.style.viewTransitionName = 'muestra-activa'; hacer(); });
+    t.finished.finally(() => { ampFoto.style.viewTransitionName = ''; });
+  } else hacer();
+}
+function moverse(d){
+  setTimeout(() => { const p = PIEZAS[actual]; document.getElementById('amp-aviso').textContent = p.nombre + ', ' + POR[p.quien]; }, 0);
+  // Anterior y siguiente siguen el orden del catálogo, con el filtro que esté puesto
+  const visibles = [...grilla.querySelectorAll('li:not([hidden]) .pieza')].map(b => +b.dataset.i);
+  const k = visibles.indexOf(actual);
+  pintar(visibles[(k + d + visibles.length) % visibles.length]);
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('.pieza');
+  if (b) abrir(+b.dataset.i, b);
+});
+// Cerrar: la muestra vuelve a su lugar en la carta
+function cerrar(){
+  if (!dlg.open) return;
+  const img = origen && origen.querySelector('.muestra__foto');
+  if (document.startViewTransition && img && !SIN_MOVIMIENTO()) {
+    ponerZoom(1);
+    ampFoto.style.viewTransitionName = 'muestra-activa';
+    const t = document.startViewTransition(() => {
+      ampFoto.style.viewTransitionName = '';
+      dlg.close();
+      origen.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+      img.style.viewTransitionName = 'muestra-activa';
+    });
+    t.finished.finally(() => { img.style.viewTransitionName = ''; marco.style.transform = ''; marco.style.opacity = ''; });
+  } else dlg.close();
+}
+document.getElementById('amp-cerrar').addEventListener('click', cerrar);
+dlg.addEventListener('cancel', e => { e.preventDefault(); cerrar(); });
+document.getElementById('amp-ant').addEventListener('click', () => moverse(-1));
+document.getElementById('amp-sig').addEventListener('click', () => moverse(1));
+dlg.addEventListener('close', () => {
+  document.body.classList.remove('con-ampliacion');
+  history.replaceState(null, '', location.pathname + location.search);
+  marco.style.transform = ''; marco.style.opacity = '';
+  if (origen) origen.focus({ preventScroll: true });
+});
+dlg.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') moverse(-1);
+  if (e.key === 'ArrowRight') moverse(1);
+});
+// Gestos sobre la foto ampliada:
+// de lado, pasa de pieza; hacia abajo, cierra; doble toque o "Ver de cerca", acerca para ver la puntada
+var visor = document.getElementById('amp-visor');
+var marco = dlg.querySelector('.ampliacion__cuerpo');
+var botonCerca = document.getElementById('amp-acercar');
+var zoom = 1, tx = 0, ty = 0;
+const ZOOM = 2.5;
+function limitar(){
+  const mx = (zoom - 1) * visor.clientWidth / 2, my = (zoom - 1) * visor.clientHeight / 2;
+  tx = Math.max(-mx, Math.min(mx, tx)); ty = Math.max(-my, Math.min(my, ty));
+}
+function aplicarZoom(){ ampFoto.style.transform = zoom > 1 ? 'translate(' + tx + 'px,' + ty + 'px) scale(' + zoom + ')' : ''; }
+function ponerZoom(z, px, py){
+  zoom = z; tx = 0; ty = 0;
+  if (z > 1 && px !== undefined) {
+    const r = visor.getBoundingClientRect();
+    tx = (px - r.left - r.width / 2) * (1 - z);
+    ty = (py - r.top - r.height / 2) * (1 - z);
+    limitar();
+  }
+  aplicarZoom();
+  visor.classList.toggle('acercada', z > 1);
+  botonCerca.setAttribute('aria-pressed', z > 1);
+  botonCerca.querySelector('span').textContent = z > 1 ? 'Ver entera' : 'Ver de cerca';
+  botonCerca.querySelector('use').setAttribute('href', z > 1 ? '#i-lupa-menos' : '#i-lupa');
+}
+botonCerca.addEventListener('click', () => ponerZoom(zoom > 1 ? 1 : ZOOM));
+botonCerca.addEventListener('pointerdown', e => e.stopPropagation());
+
+let gesto = null, ultimoToque = { t: 0, x: 0, y: 0 };
+visor.addEventListener('pointerdown', e => {
+  if (gesto) return;
+  gesto = { id: e.pointerId, x: e.clientX, y: e.clientY, tx, ty, eje: null, dx: 0, dy: 0 };
+  visor.setPointerCapture(e.pointerId);
+});
+visor.addEventListener('pointermove', e => {
+  if (!gesto || e.pointerId !== gesto.id) return;
+  gesto.dx = e.clientX - gesto.x; gesto.dy = e.clientY - gesto.y;
+  if (!gesto.eje && Math.hypot(gesto.dx, gesto.dy) > 10) gesto.eje = zoom > 1 ? 'mover' : (Math.abs(gesto.dx) > Math.abs(gesto.dy) ? 'x' : 'y');
+  if (gesto.eje === 'mover') {
+    visor.classList.add('arrastrando');
+    tx = gesto.tx + gesto.dx; ty = gesto.ty + gesto.dy; limitar(); aplicarZoom();
+  } else if (gesto.eje === 'y') {
+    marco.classList.add('arrastrando');
+    const d = Math.max(0, gesto.dy);
+    marco.style.transform = 'translateY(' + d + 'px)';
+    marco.style.opacity = String(Math.max(.4, 1 - d / 500));
+  }
+});
+function soltar(e, cancelado){
+  if (!gesto || e.pointerId !== gesto.id) return;
+  const g = gesto; gesto = null;
+  visor.classList.remove('arrastrando'); marco.classList.remove('arrastrando');
+  if (cancelado) { marco.style.transform = ''; marco.style.opacity = ''; return; }
+  if (g.eje === 'x' && Math.abs(g.dx) > 50) { moverse(g.dx < 0 ? 1 : -1); return; }
+  if (g.eje === 'y') {
+    if (g.dy > 110) { cerrar(); return; }
+    marco.style.transform = ''; marco.style.opacity = ''; return;
+  }
+  if (!g.eje) {
+    // Un toque: si es el segundo en poco tiempo y cerca del primero, acerca o aleja
+    const ahora = performance.now();
+    if (ahora - ultimoToque.t < 320 && Math.hypot(e.clientX - ultimoToque.x, e.clientY - ultimoToque.y) < 30) {
+      ponerZoom(zoom > 1 ? 1 : ZOOM, e.clientX, e.clientY);
+      ultimoToque.t = 0;
+    } else ultimoToque = { t: ahora, x: e.clientX, y: e.clientY };
+  }
+}
+visor.addEventListener('pointerup', e => soltar(e, false));
+visor.addEventListener('pointercancel', e => soltar(e, true));
+
+// Link directo a una pieza: #pieza-D-07
+const pedida = location.hash.match(/^#pieza-([DI]-\d{2})$/);
+if (pedida) {
+  const i = PIEZAS.findIndex(p => p.numero === pedida[1]);
+  if (i >= 0) { origen = document.querySelector('.pieza[data-i="' + i + '"]'); pintar(i); dlg.showModal(); panelArriba(); }
+}
+
+// Carrusel de la portada: gira sin fin y siempre hacia adelante (al final sigue con la primera, sin volver para atrás).
+// Pasa solo cada 7 s, se mueve con el dedo y tiene flechas en la computadora. Se frena 10 s después de tocarlo,
+// mientras tiene el foco, fuera de pantalla o con la ampliación abierta, y del todo con «Pausar».
+// Con «reducir movimiento» arranca en pausa.
+(() => {
+  const car = document.getElementById('carrusel');
+  const reales = [...car.children];
+  const n = reales.length, C = 2;
+  const clonar = d => {
+    const c = d.cloneNode(true);
+    c.classList.add('clon');
+    c.setAttribute('aria-hidden', 'true');
+    c.querySelectorAll('img').forEach(im => { im.alt = ''; im.removeAttribute('fetchpriority'); im.loading = 'lazy'; });
+    return c;
+  };
+  reales.slice(-C).reverse().forEach(d => car.insertBefore(clonar(d), car.firstChild));
+  reales.slice(0, C).forEach(d => car.appendChild(clonar(d)));
+  const todas = [...car.children];
+  const puntos = document.getElementById('car-puntos');
+  const epigrafe = document.getElementById('car-epigrafe');
+  const pausa = document.getElementById('car-pausa');
+  const portada = car.closest('.portada');
+  const INTERVALO = 7000;
+  let q = C, pausado = SIN_MOVIMIENTO(), frenoHasta = 0, visible = true, conFoco = false;
+  const real = x => ((x - C) % n + n) % n;
+  const izquierda = x => todas[x].offsetLeft - (car.clientWidth - todas[x].offsetWidth) / 2;
+  reales.forEach((d, k) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-label', 'Foto ' + (k + 1) + ' de ' + n);
+    b.innerHTML = '<span></span>';
+    b.addEventListener('click', () => { ir(C + k); frenar(); });
+    puntos.appendChild(b);
+  });
+  function marcar(x){
+    q = x;
+    todas.forEach((d, k) => d.classList.toggle('activa', k === x));
+    const r = real(x);
+    [...puntos.children].forEach((b, k) => b.setAttribute('aria-current', k === r ? 'true' : 'false'));
+    epigrafe.textContent = reales[r].querySelector('img').dataset.epigrafe || '';
+  }
+  // Si quedó sobre una copia (las de los bordes), salta sin que se note a la foto real
+  function acomodar(){
+    let x = q;
+    if (x < C) x += n; else if (x >= C + n) x -= n;
+    if (x === q) return;
+    car.classList.add('saltando');
+    car.scrollTo({ left: izquierda(x), behavior: 'instant' });
+    marcar(x);
+    requestAnimationFrame(() => requestAnimationFrame(() => car.classList.remove('saltando')));
+  }
+  function ir(x){
+    car.scrollTo({ left: izquierda(x), behavior: SIN_MOVIMIENTO() ? 'instant' : 'smooth' });
+    marcar(x);
+  }
+  function cercana(){
+    const centro = car.scrollLeft + car.clientWidth / 2;
+    let mejor = 0, dist = Infinity;
+    todas.forEach((d, k) => { const c = d.offsetLeft + d.offsetWidth / 2; const dd = Math.abs(c - centro); if (dd < dist) { dist = dd; mejor = k; } });
+    return mejor;
+  }
+  function alParar(){ marcar(cercana()); acomodar(); }
+  let quieto;
+  if ('onscrollend' in window) car.addEventListener('scrollend', alParar);
+  else car.addEventListener('scroll', () => { clearTimeout(quieto); quieto = setTimeout(alParar, 140); }, { passive: true });
+  function frenar(){ frenoHasta = Date.now() + 10000; }
+  car.addEventListener('pointerdown', frenar);
+  car.addEventListener('wheel', frenar, { passive: true });
+  car.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { ir(q + 1); frenar(); e.preventDefault(); }
+    if (e.key === 'ArrowLeft') { ir(q - 1); frenar(); e.preventDefault(); }
+  });
+  portada.addEventListener('focusin', e => { if (e.target !== pausa) conFoco = true; });
+  portada.addEventListener('focusout', () => { conFoco = false; });
+  function pintarPausa(){
+    pausa.querySelector('span').textContent = pausado ? 'Reproducir' : 'Pausar';
+    pausa.querySelector('use').setAttribute('href', pausado ? '#i-play' : '#i-pausa');
+  }
+  pausa.addEventListener('click', () => { pausado = !pausado; frenoHasta = 0; pintarPausa(); });
+  document.getElementById('car-ant').addEventListener('click', () => { ir(q - 1); frenar(); });
+  document.getElementById('car-sig').addEventListener('click', () => { ir(q + 1); frenar(); });
+  if ('IntersectionObserver' in window) new IntersectionObserver(es => { visible = es[0].isIntersecting; }, { threshold: .4 }).observe(portada);
+  const ubicar = () => { car.scrollTo({ left: izquierda(q), behavior: 'instant' }); };
+  addEventListener('resize', ubicar);
+  addEventListener('load', ubicar);
+  setInterval(() => {
+    if (pausado || conFoco || !visible || document.hidden || Date.now() < frenoHasta || dlg.open) return;
+    ir(q + 1);
+  }, INTERVALO);
+  ubicar(); marcar(C); pintarPausa();
+})();
+
+</script>
+</body>
+</html>
